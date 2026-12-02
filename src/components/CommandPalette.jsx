@@ -21,7 +21,7 @@ export const CommandPalette = ({
   const actions = [
     {
       id: 'hire',
-      title: 'sudo hire amit',
+      title: 'sudo hire nikunj',
       category: 'Easter Egg',
       icon: Sparkles,
       color: '#a855f7',
@@ -102,7 +102,7 @@ export const CommandPalette = ({
     },
     {
       id: 'contact',
-      title: 'Get In Touch / Contact Amit',
+      title: 'Get In Touch / Contact Nikunj',
       category: 'Action',
       icon: Mail,
       color: '#ec4899',

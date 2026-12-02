@@ -129,7 +129,7 @@ export const HowIBuiltThisModal = ({ isOpen, onClose }) => {
         <div className="built-modal-footer">
           <div className="built-footer-status">
             <CheckCircle2 size={15} className="text-emerald-400" />
-            <span>Built by Amit Vanpariya — 100% Production Ready</span>
+            <span>Built by Nikunj Bavishiya — 100% Production Ready</span>
           </div>
           <button onClick={onClose} className="btn-primary" style={{ padding: '0.45rem 1.25rem', fontSize: '0.85rem' }}>
             Back to Portfolio

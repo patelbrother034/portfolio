@@ -2,13 +2,13 @@ import React, { useState, useEffect } from 'react';
 import { Terminal, CheckCircle2, ChevronRight } from 'lucide-react';
 
 const bootSteps = [
-  { text: 'Initializing CoreCLR .NET 8 Runtime...', time: '0.04s' },
-  { text: 'Mounting ASP.NET Core Web API & CQRS Pipelines...', time: '0.22s' },
-  { text: 'Connecting SQL Server & Entity Framework Core...', time: '0.45s' },
-  { text: 'Indexing C# Solutions, Projects & Architecture Blueprints...', time: '0.68s' },
-  { text: 'Synchronizing Experience Timeline (Since Jan 2024 @ Citta)...', time: '0.90s' },
-  { text: 'Launching UI Engine & Interactive .NET Terminal...', time: '1.15s' },
-  { text: 'System Ready. Welcome to Amit Vanpariya Portfolio.', time: '1.35s' }
+  { text: 'Initializing Full-Stack Runtime (Node.js / Next.js)...', time: '0.04s' },
+  { text: 'Mounting REST & GraphQL API Pipelines...', time: '0.22s' },
+  { text: 'Connecting PostgreSQL, SQL Server & Prisma ORM...', time: '0.45s' },
+  { text: 'Indexing LiveSpace Pro, Vihaan Infotech & Wandering Wolf...', time: '0.68s' },
+  { text: 'Synchronizing Experience Timeline (ZipBooks / Citta / Tech Nishal)...', time: '0.90s' },
+  { text: 'Launching UI Engine & Interactive CLI Terminal...', time: '1.15s' },
+  { text: 'System Ready. Welcome to Nikunj Bavishiya Portfolio.', time: '1.35s' }
 ];
 
 export const BootSequence = ({ onComplete }) => {
@@ -66,7 +66,7 @@ export const BootSequence = ({ onComplete }) => {
           </div>
           <div className="boot-title">
             <Terminal size={13} className="text-purple-400" />
-            <span>AmitOS v2.8 (x86_64-dotnet8)</span>
+            <span>NikunjOS v3.0 (x86_64-fullstack)</span>
           </div>
           <button onClick={handleFinish} className="boot-skip-btn">
             Skip [Esc]

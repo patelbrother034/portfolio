@@ -10,7 +10,7 @@ export const DotNetTerminal = () => {
   const [history, setHistory] = useState([
     {
       type: 'system',
-      text: 'AmitOS CLI Terminal [Version 2.8.0] - Type "help" or click quick commands below.'
+      text: 'NikunjOS CLI Terminal [Version 3.0.0] - Type "help" or click quick commands below.'
     }
   ]);
   const [cmdIndex, setCmdIndex] = useState(-1);
@@ -25,19 +25,19 @@ export const DotNetTerminal = () => {
   const csharpCode = `using System;
 using System.Collections.Generic;
 
-namespace AmitVanpariya.Portfolio;
+namespace NikunjBavishiya.Portfolio;
 
 public class Developer
 {
-    public string Name { get; set; } = "Amit Vanpariya";
-    public string Role { get; set; } = ".NET & C# Developer";
+    public string Name { get; set; } = "Nikunj Bavishiya";
+    public string Role { get; set; } = "Full-Stack Web Developer";
     public string Experience { get; set; } = "${expValue} Years";
     public bool AvailableForHire { get; set; } = true;
 
     public List<string> TechStack => new()
     {
-        "ASP.NET Core", "C#", "Entity Framework Core",
-        "SQL Server", "Angular", "React", "REST APIs"
+        "React", "Next.js", "Angular", "Node.js",
+        "TypeScript", "PostgreSQL", "SQL Server", "REST APIs"
     };
 
     public void BuildEnterpriseSolution()
@@ -60,7 +60,7 @@ public class Developer
     setPastCmds((prev) => [...prev, raw]);
     setCmdIndex(-1);
 
-    const newHistory = [...history, { type: 'input', text: `amit@portfolio:~$ ${raw}` }];
+    const newHistory = [...history, { type: 'input', text: `nikunj@portfolio:~$ ${raw}` }];
 
     switch (cmd) {
       case 'help':
@@ -68,13 +68,13 @@ public class Developer
           type: 'output',
           text: `Available commands:
   • dotnet run        - Compiles and runs DeveloperProfile.cs
-  • about             - Summary of Amit's background & vision
+  • about             - Summary of Nikunj's background & vision
   • skills            - Overview of core backend, frontend & data tech
-  • projects          - Highlights major enterprise applications
-  • experience        - Career timeline (Citta Solutions, Mission Dev)
+  • projects          - Highlights LiveSpace Pro, Vihaan Infotech & Wandering Wolf
+  • experience        - Career timeline (ZipBooks, Citta Solutions, Tech Nishal)
   • contact           - Direct contact channels (Email, Phone, LinkedIn)
   • github            - GitHub profile and repository link
-  • sudo hire amit    - ⭐ Priority direct hire sequence (Easter Egg)
+  • sudo hire nikunj  - ⭐ Priority direct hire sequence (Easter Egg)
   • clear             - Clears terminal output`
         });
         break;
@@ -82,7 +82,7 @@ public class Developer
       case 'about':
         newHistory.push({
           type: 'output',
-          text: `Amit Vanpariya is a dedicated .NET & C# Developer with ${expValue} years of active experience specializing in high-throughput enterprise backends, SQL Server optimization, and modern Angular/React SPAs. Focused on scalable architectures, clean code, and business impact.`
+          text: `Nikunj Bavishiya is a dedicated Full-Stack Web Developer with ${expValue} years of active experience specializing in scalable SaaS platforms, modern React/Next.js/Angular frontends, and resilient backend APIs.`
         });
         break;
 
@@ -90,21 +90,21 @@ public class Developer
         newHistory.push({
           type: 'output',
           text: `CORE STACK:
-  • Backend:  .NET 8, C#, ASP.NET Core Web API, EF Core, CQRS, MediatR
-  • Database: MS SQL Server, Stored Procedures, Index Tuning, PostgreSQL
-  • Frontend: Angular, React, TypeScript, DevExpress Grid Components
-  • Cloud:    Microsoft Azure, Docker, GitHub Actions CI/CD`
+  • Frontend: React, Next.js, Angular, TypeScript, Tailwind CSS
+  • Backend:  Node.js, Express, ASP.NET Core, REST APIs, GraphQL
+  • Database: PostgreSQL, MS SQL Server, MongoDB, Prisma ORM
+  • Cloud:    Vercel, Azure, Docker, GitHub Actions CI/CD`
         });
         break;
 
       case 'projects':
         newHistory.push({
           type: 'output',
-          text: `FEATURED ENTERPRISE SYSTEMS:
-  1. Ameet Opticals            - Optical Store SaaS & Inventory Billing (.NET + Angular)
-  2. Tikawoo Web Portal        - Enterprise CRM/ERP & Credit Risk Engine (ASP.NET Core)
-  3. Big Box Footwear          - Multi-branch Retail & Commission POS (ASP.NET MVC)
-  4. Passenger Transport Fleet - Mission software transit dispatch system (DevExpress)`
+          text: `FEATURED LIVE SYSTEMS:
+  1. LiveSpace Pro        - Multi-Property PG & Co-Living SaaS (8 Roles, 10 Modules)
+  2. Vihaan Infotech      - IT Infrastructure, CCTV & AMC Platform + AI Assistant
+  3. The Wandering Wolf   - Community Group Travel & Trip Booking Platform
+  4. Passenger Transport  - Enterprise Fleet & Route Management System`
         });
         break;
 
@@ -112,8 +112,8 @@ public class Developer
         newHistory.push({
           type: 'output',
           text: `CAREER TIMELINE (${expValue} Years Total):
-  • May 2025 - Present : Junior Software Developer @ Mission Dev India Pvt Ltd
-  • Jan 2024 - Mar 2025: Junior Software Developer @ Citta Solutions Pvt Ltd (15 mos)
+  • May 2025 - Present : Full-Stack Web Developer @ ZipBooks Software Solutions
+  • Jan 2024 - Mar 2025: Full-Stack Web Developer @ Citta Solutions Pvt Ltd (15 mos)
   • Jul 2023 - Nov 2023: Junior Web Developer @ Tech Nishal (5 mos)`
         });
         break;
@@ -144,15 +144,16 @@ public class Developer
         setInputVal('');
         return;
 
+      case 'sudo hire nikunj':
       case 'sudo hire amit':
       case 'hire':
-      case 'hire amit':
+      case 'hire nikunj':
         newHistory.push({
           type: 'success',
           text: `🎉 EXCELLENT DECISION!
 [AUTH] Privileges elevated: root / hiring-manager
 [INFO] Initiating direct hire onboarding protocol...
-[SUCCESS] Amit Vanpariya is ready to deliver high-performance .NET solutions for your team!`
+[SUCCESS] Nikunj Bavishiya is ready to deliver high-performance Full-Stack solutions for your team!`
         });
         confetti({
           particleCount: 80,
@@ -280,17 +281,17 @@ public class Developer
           <code>
             <span className="token-keyword">using</span> <span className="token-namespace">System</span>;{'\n'}
             <span className="token-keyword">using</span> <span className="token-namespace">System.Collections.Generic</span>;{'\n\n'}
-            <span className="token-keyword">namespace</span> <span className="token-namespace">AmitVanpariya.Portfolio</span>;{'\n\n'}
+            <span className="token-keyword">namespace</span> <span className="token-namespace">NikunjBavishiya.Portfolio</span>;{'\n\n'}
             <span className="token-keyword">public class</span> <span className="token-class">Developer</span>{'\n'}
             {'{'}{'\n'}
-            {'    '}<span className="token-keyword">public string</span> Name {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-string">"Amit Vanpariya"</span>;{'\n'}
-            {'    '}<span className="token-keyword">public string</span> Role {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-string">".NET & C# Developer"</span>;{'\n'}
+            {'    '}<span className="token-keyword">public string</span> Name {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-string">"Nikunj Bavishiya"</span>;{'\n'}
+            {'    '}<span className="token-keyword">public string</span> Role {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-string">"Full-Stack Web Developer"</span>;{'\n'}
             {'    '}<span className="token-keyword">public string</span> Experience {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-string">"{expValue} Years"</span>;{'\n'}
             {'    '}<span className="token-keyword">public bool</span> AvailableForHire {'{'} <span className="token-keyword">get</span>; <span className="token-keyword">set</span>; {'}'} = <span className="token-keyword">true</span>;{'\n\n'}
             {'    '}<span className="token-keyword">public List</span>&lt;<span className="token-keyword">string</span>&gt; TechStack =&gt; <span className="token-keyword">new</span>(){'\n'}
             {'    '}{'{'}{'\n'}
-            {'        '}<span className="token-string">"ASP.NET Core"</span>, <span className="token-string">"C#"</span>, <span className="token-string">"Entity Framework Core"</span>,{'\n'}
-            {'        '}<span className="token-string">"SQL Server"</span>, <span className="token-string">"Angular"</span>, <span className="token-string">"React"</span>, <span className="token-string">"REST APIs"</span>{'\n'}
+            {'        '}<span className="token-string">"React"</span>, <span className="token-string">"Next.js"</span>, <span className="token-string">"Angular"</span>,{'\n'}
+            {'        '}<span className="token-string">"Node.js"</span>, <span className="token-string">"TypeScript"</span>, <span className="token-string">"PostgreSQL"</span>, <span className="token-string">"REST APIs"</span>{'\n'}
             {'    '}{'}'};{'\n\n'}
             {'    '}<span className="token-keyword">public void</span> <span className="token-method">BuildEnterpriseSolution</span>(){'\n'}
             {'    '}{'{'}{'\n'}
@@ -335,14 +336,14 @@ public class Developer
 
           {/* Command Prompt Input */}
           <div className="cli-prompt-row">
-            <span className="cli-prompt-label">amit@portfolio:~$</span>
+            <span className="cli-prompt-label">nikunj@portfolio:~$</span>
             <input
               ref={inputRef}
               type="text"
               value={inputVal}
               onChange={(e) => setInputVal(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="type help, about, skills, sudo hire amit..."
+              placeholder="type help, about, skills, sudo hire nikunj..."
               className="cli-prompt-input"
               spellCheck={false}
               autoComplete="off"

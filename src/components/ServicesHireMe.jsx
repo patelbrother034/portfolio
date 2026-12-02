@@ -105,7 +105,7 @@ export const ServicesHireMe = ({ onOpenContact, onShowToast }) => {
     const serviceName = serviceObj ? serviceObj.title : formData.serviceId;
     const subject = encodeURIComponent(`Project Inquiry: ${serviceName} - ${formData.name}`);
     const body = encodeURIComponent(
-      `Hi Amit,\n\nI have a project opportunity and would like to discuss it with you.\n\n` +
+      `Hi Nikunj,\n\nI have a project opportunity and would like to discuss it with you.\n\n` +
       `• Project Type: ${serviceName}\n` +
       `• Scope: ${formData.projectScope}\n` +
       `• Desired Timeline: ${formData.timeline}\n` +
@@ -435,7 +435,7 @@ export const ServicesHireMe = ({ onOpenContact, onShowToast }) => {
                       <Mail size={16} />
                     </div>
                     <div className="channel-info">
-                      <span className="channel-label">Email Amit Directly</span>
+                      <span className="channel-label">Email Nikunj Directly</span>
                       <span className="channel-value">{personal.email}</span>
                     </div>
                     <button type="button" className="btn-copy-chip">

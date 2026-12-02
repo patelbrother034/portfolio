@@ -132,7 +132,7 @@ export const Hero = ({ onOpenContact, onShowToast }) => {
             </div>
 
             <h1 className="hero-name">
-              Amit <span className="gradient-text-purple">Vanpariya</span>
+              Nikunj <span className="gradient-text-purple">Bavishiya</span>
             </h1>
 
             <h2 className="hero-role">

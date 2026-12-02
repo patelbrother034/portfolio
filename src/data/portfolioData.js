@@ -3,18 +3,18 @@ import { getTotalExperienceMonths, formatExperienceDecimal, formatDuration, getJ
 const rawExperience = [
   {
     id: "exp-1",
-    company: "Mission Dev India Pvt Ltd",
-    shortName: "MD",
-    role: "Junior Software Developer",
+    company: "ZipBooks Software Solutions",
+    shortName: "ZB",
+    role: "Full-Stack Web Developer",
     period: "May 2025 - Present",
     startDate: "2025-05-01",
     isCurrent: true,
-    description: "Building REST APIs, complex SQL, DevExpress components, Angular basics and database optimizations.",
+    description: "Building scalable full-stack SaaS web applications, accounting & business dashboards, REST APIs, and optimized database systems.",
     highlights: [
-      "Developing scalable RESTful APIs with ASP.NET Core and Entity Framework Core",
-      "Implementing high-performance DevExpress grid components for enterprise management suites",
-      "Writing and optimizing stored procedures, views, and indexes in SQL Server",
-      "Collaborating with cross-functional teams to integrate Angular frontend interfaces"
+      "Architecting and shipping full-stack web features with React, Angular, and Node.js",
+      "Building scalable RESTful APIs and multi-tenant business management modules",
+      "Optimizing SQL queries, stored procedures, and frontend performance",
+      "Collaborating across product and engineering teams for production releases"
     ],
     logoColor: "#7c3aed"
   },
@@ -22,18 +22,18 @@ const rawExperience = [
     id: "exp-2",
     company: "Citta Solutions Pvt Ltd",
     shortName: "CS",
-    role: "Junior Software Developer",
+    role: "Full-Stack Web Developer",
     period: "Jan 2024 - Mar 2025",
     startDate: "2024-01-01",
     endDate: "2025-03-31",
     fixedMonths: 15,
     isCurrent: false,
-    description: "Developed web applications using ASP.NET (MVC & Web Forms), SQL Server, Azure and led multiple projects.",
+    description: "Developed enterprise web applications, database-driven portals, and responsive client interfaces.",
     highlights: [
-      "Built and maintained robust business portals using ASP.NET MVC and C#",
-      "Architected SQL Server database schemas, data migration scripts, and triggers",
-      "Deployed applications to Microsoft Azure cloud infrastructure",
-      "Led feature development sprints and mentored entry-level developers"
+      "Built and maintained robust business portals and RESTful backend services",
+      "Architected relational database schemas, migration scripts, and performance indexes",
+      "Deployed and maintained production applications on cloud infrastructure",
+      "Led feature development sprints and collaborated closely with QA & product teams"
     ],
     logoColor: "#3b82f6"
   },
@@ -64,16 +64,16 @@ const totalExpFormatted = formatDuration(totalExpMonths);
 
 export const portfolioData = {
   personal: {
-    name: "Amit Vanpariya",
-    initials: "AV",
-    role: ".NET & C# Developer",
+    name: "Nikunj Bavishiya",
+    initials: "NB",
+    role: "Full-Stack Web Developer",
     greeting: "Hi there! I'm",
-    tagline: "I build scalable web applications and business management systems that solve real problems and drive growth.",
-    avatar: "/amit_portrait.jpg?v=2",
-    email: "amitvanpariya2002@gmail.com",
-    phone: "+91 9106880789",
-    github: "https://github.com/ARV1811",
-    linkedin: "https://www.linkedin.com/in/amit-vanpariya-813122241",
+    tagline: "I build scalable full-stack web applications, SaaS platforms, and modern business systems that solve real problems and drive growth.",
+    avatar: "/nikunj_portrait.jpg",
+    email: "njpatel4269@gmail.com",
+    phone: "+91 9510747730",
+    github: "https://github.com/nikunjbavishiya",
+    linkedin: "https://www.linkedin.com/in/nikunjbavishiya",
     availableForHire: true,
     stats: [
       {
@@ -111,8 +111,8 @@ export const portfolioData = {
   about: {
     title: "My Story",
     bio: [
-      `I am a passionate .NET & C# Developer dedicated to engineering resilient, high-performance web applications and enterprise-grade software. Over the past ${totalExpDecimal} years, I have architected and deployed solutions ranging from optical business management systems to high-throughput CRM/ERP portals.`,
-      "My core strength lies in translating complex business logic into clean, maintainable, and high-throughput architectures using ASP.NET Core, C#, Entity Framework Core, SQL Server, and modern frontend frameworks like React and Angular.",
+      `I am a passionate Full-Stack Web Developer dedicated to engineering resilient, high-performance web applications and SaaS products. Over the past ${totalExpDecimal} years, I have architected and deployed solutions ranging from multi-property PG operations SaaS (LiveSpace Pro) to B2B IT platforms and community travel systems.`,
+      "My core strength lies in translating complex business logic into clean, maintainable, and high-throughput architectures using React, Next.js, Angular, Node.js, TypeScript, and SQL/NoSQL databases.",
       "I value clean code principles, database performance optimization, responsive design, and seamless user experiences."
     ]
   },
@@ -121,77 +121,72 @@ export const portfolioData = {
     {
       id: "01",
       number: "01",
-      title: "Ameet Opticals",
-      subtitle: "Optical Store Management System",
-      description: "Complete business management solution to manage customers, products, inventory, billing, payments and analytics.",
-      longDescription: "A comprehensive SaaS and on-premise store management ecosystem developed specifically for optical healthcare and retail. It streamlines the complete lifecycle from patient eye exam records (OD/OS prescription parameters), automated lab order routing, barcode-based frame & contact lens inventory tracking, to multi-mode billing with real-time sales reporting.",
-      image: "/project_opticals.png",
+      title: "LiveSpace Pro",
+      subtitle: "Multi-Property PG & Co-Living SaaS",
+      description: "Intelligent property operations platform featuring 8-role workspace switching, real-time bed occupancy tracking, INR rent collection, and maintenance management.",
+      longDescription: "An end-to-end multi-property PG & co-living operations SaaS engineered for Indian operators. Features 10 integrated modules (Properties, Tenants, Beds & Rooms, Payments, Maintenance, Communication, AI Operations Hub, Reports, Settings), 8-persona Quick Switcher, Ctrl+K command search, and real-time occupancy & revenue analytics.",
+      image: "/project_livespace.png",
       gallery: [
-        { title: "Main Dashboard", image: "/project_opticals.png", description: "Real-time revenue metrics, sales analytics curve, quick actions & top selling products" },
-        { title: "Authentication & Portal Login", image: "/opticals_login.png", description: "Role-based authentication screen with feature overview pills" },
-        { title: "Stock Statistics & Analytics", image: "/opticals_analytics.png", description: "Stock distribution donut charts, low-stock alerts, and inventory health index" }
+        { title: "Owner Dashboard", image: "/project_livespace.png", description: "Real-time PG occupancy breakdown (86% / 148 of 172 beds), monthly revenue (₹4.85L), and quick actions" },
+        { title: "Portal Authentication", image: "/project_livespace_login.png", description: "Split-screen authentication with Quick Bypass (Demo) and multi-role workspace access" }
       ],
-      tags: ["Angular", ".NET", "SQL", "REST API"],
+      tags: ["Angular", "TypeScript", "Tailwind CSS", "PrimeIcons"],
       features: [
-        "Digital patient eye prescription records management (OD/OS/Sph/Cyl/Ax)",
-        "Real-time frame and contact lens inventory with automatic low-stock alerts",
-        "Point of Sale (POS) billing with discount engine and GST invoice generation",
-        "Interactive sales analytics dashboard and revenue performance charts",
-        "Role-based staff authentication (Optometrist, Store Manager, Cashier)"
+        "8-role Universal Quick Switcher (Owner, Tenant, Warden, Caretaker, Accountant, Parent, SuperAdmin, Enterprise)",
+        "Real-time PG, Room & Bed occupancy breakdown with monthly revenue KPIs",
+        "INR rent collection, Paid/Pending/Overdue tracking & expense logging",
+        "Priority-triaged maintenance tickets, announcements & AI Operations Hub",
+        "Light/Dark theme toggle & Ctrl+K command search"
       ],
-      architecture: "Tiered architectural pattern using ASP.NET Core Web API with repository pattern, SQL Server stored procedures for lightning-fast queries, and an Angular SPA frontend with reactive forms.",
-      github: "https://github.com/ARV1811/ameet-opticals",
-      liveDemo: "https://ameet-opticals-demo.vercel.app"
+      architecture: "Modular Angular SPA with local-first demo state, PrimeIcons + Tailwind utility tokens, role-based workspace routing, and responsive SaaS admin shell.",
+      github: "https://github.com/nikunjbavishiya",
+      liveDemo: "https://live-space-demo.vercel.app/owner/dashboard"
     },
     {
       id: "02",
       number: "02",
-      title: "Tikawoo Web Portal",
-      subtitle: "CRM / ERP / Credit Management",
-      description: "Modules for CRM, ERP and credit systems with role-based access, APIs and large data handling.",
-      longDescription: "An enterprise-level financial and customer relationship suite engineered for large-scale operations. Tikawoo handles multi-million dollar credit limits, risk assessment workflows, automated payment collections, delinquent account tracking, and high-volume transaction processing with millisecond response times.",
-      image: "/project_crm.png",
+      title: "Vihaan Infotech",
+      subtitle: "IT Infrastructure, CCTV & AMC Platform",
+      description: "Modern B2B IT services & hardware solutions platform with interactive solution tabs, expandable service cards, AMC workflow, and an AI chat assistant.",
+      longDescription: "A production B2B IT services & hardware solutions web application built for Vihaan Infotech. Includes 6 expandable service modules (CCTV, Hardware, Networking, Server Solutions, AMC, IT Infrastructure), a 3-tab Solutions Explorer, 4-step AMC workflow, and a floating 'Ask Vihaan' AI chat drawer.",
+      image: "/project_vihaan.png",
       gallery: [
-        { title: "Product Management Grid", image: "/tikawoo_products.png", description: "Enterprise product catalog with status badges, subcategories, and CRUD action controls" },
-        { title: "Financial & Query Analytics", image: "/tikawoo_analytics.png", description: "Monthly income curve, queries ratio donut chart, and sales performance indicators" },
-        { title: "Sign In & Partner Portal", image: "/tikawoo_login.png", description: "Branded corporate authentication portal for Tikawoo Adhesives enterprise partners" }
+        { title: "Services & AI Assistant", image: "/project_vihaan.png", description: "6 numbered IT service cards with expandable details and floating 'Ask Vihaan' AI chat drawer" }
       ],
-      tags: ["ASP.NET Core", "C#", "JavaScript", "SQL Server"],
+      tags: ["React", "Vite", "Tailwind CSS", "AI Chat"],
       features: [
-        "Dynamic customer credit line allocation and live credit risk scoring",
-        "Automated collection tracking and multi-tier delinquency notification pipelines",
-        "Paginated data grids handling 50,000+ customer records with instant server-side filtering",
-        "JWT-based granular role permissions and audit trail logging",
-        "Financial reporting engine exporting to Excel and PDF formats"
+        "6 numbered service cards with expandable Learn More details panels",
+        "Interactive 3-tab Solutions Explorer (CCTV, Networking, Server Solutions)",
+        "Floating 'Ask Vihaan' AI chat assistant with quick prompts",
+        "4-step AMC & installation workflow with consultation enquiry form",
+        "Clean navy, lime, and cobalt visual hierarchy"
       ],
-      architecture: "ASP.NET Core 8 Clean Architecture with CQRS pattern (MediatR), Entity Framework Core with Redis caching layer, and optimized SQL views.",
-      github: "https://github.com/ARV1811/tikawoo-portal",
-      liveDemo: "https://tikawoo-portal-demo.vercel.app"
+      architecture: "Vite-bundled React SPA deployed on Vercel with modular section components, interactive accordions/tabs, and topic-scoped AI assistant integration.",
+      github: "https://github.com/nikunjbavishiya",
+      liveDemo: "https://vihaan-infotech.vercel.app/"
     },
     {
       id: "03",
       number: "03",
-      title: "Big Box Footwear",
-      subtitle: "Admin & Sales Management",
-      description: "Admin and sales panels, product management, inventory tracking and role-based access control.",
-      longDescription: "A multi-branch retail footwear management platform with omnichannel stock visibility. It connects centralized warehouse operations with retail store sales registers, offering matrix-based size/color variant management, barcode scanning, seasonal sales analytics, and employee sales commission tracking.",
-      image: "/project_footwear.png",
+      title: "The Wandering Wolf",
+      subtitle: "Community Group Travel & Booking",
+      description: "High-visual group travel platform featuring a 5-destination interactive hero carousel with layout switcher, Indian/International trip filters, and tribe gallery.",
+      longDescription: "A community-driven group travel platform ('Travel with Strangers, Leave as Family') featuring a full-screen 5-destination Globe Express hero carousel with dynamic layout switching, category-filtered upcoming trips with INR pricing, a 32-photo community gallery, animated tribe counters, and WhatsApp booking.",
+      image: "/project_wanderingwolf.png",
       gallery: [
-        { title: "Head Office Admin Dashboard", image: "/footwear_dashboard.png", description: "Real-time sales KPIs, customer satisfaction speedometer, top selling categories & historical trend graph" },
-        { title: "Stock Management System", image: "/footwear_stock.png", description: "Granular stock entry form with barcode reference, lot numbers, and 11,750+ inventory records tracking" },
-        { title: "Sign In & Campaign Portal", image: "/footwear_login.png", description: "Authentication portal with retail footwear showroom presentation and social campaign links" }
+        { title: "Globe Express Hero Carousel", image: "/project_wanderingwolf.png", description: "5 auto-advancing destination slides with dynamic layout switcher" }
       ],
-      tags: ["ASP.NET", "C#", "JavaScript", "Bootstrap"],
+      tags: ["React", "Vite", "Tailwind CSS", "Vercel"],
       features: [
-        "Footwear SKU matrix management (sizes 6-12, colorways, categories)",
-        "Real-time warehouse-to-store stock transfers with batch approvals",
-        "Sales executive performance tracking and tiered commission calculator",
-        "Daily order checkout POS with barcode scanner integration",
-        "Sales trend forecasting using historical seasonal demand data"
+        "Full-screen 5-destination interactive hero carousel with layout switcher",
+        "Category-filtered Upcoming Trips (All / Indian / International) in INR",
+        "32-photo community moments gallery & traveler testimonials",
+        "Animated tribe stats (500+ Wolves, 12+ Trips, 6 Countries)",
+        "Early-access waitlist form & direct WhatsApp integration"
       ],
-      architecture: "Built with ASP.NET MVC, C# business logic layer, Microsoft SQL Server relational schema with index tuning, and asynchronous AJAX workflows.",
-      github: "https://github.com/ARV1811/bigbox-footwear",
-      liveDemo: "https://bigbox-footwear-demo.vercel.app"
+      architecture: "Vite-bundled frontend deployed on Vercel with custom Google Fonts (Outfit, Inter, Montserrat), interactive carousel state, and animated counters.",
+      github: "https://github.com/nikunjbavishiya",
+      liveDemo: "https://thewanderingwolf.vercel.app/"
     },
     {
       id: "04",
@@ -215,7 +210,7 @@ export const portfolioData = {
         "Automated daily revenue reconciliation and passenger manifest printing"
       ],
       architecture: "ASP.NET Core backend with DevExpress ASP.NET Core UI controls, SQL Server stored procedures, and signal-based real-time seat lock state management.",
-      github: "https://github.com/ARV1811/passenger-transport",
+      github: "https://github.com/nikunjbavishiya",
       liveDemo: "https://transport-software-demo.vercel.app"
     }
   ],
